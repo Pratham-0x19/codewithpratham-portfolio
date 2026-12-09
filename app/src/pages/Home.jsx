@@ -35,7 +35,7 @@ const Home = () => {
   const suff = isGraduated ? "" : yearOrdinals[rawYear];
 
   const STATS = [
-    { id: 1, value: "2", suffix: "+", label: "Deployed (Still Alive)" },
+    { id: 1, value: "3", label: "Deployed (Still Alive)" },
     {
       id: 2,
       value: isGraduated ? "B.Tech" : studyYear,
@@ -94,9 +94,46 @@ const Home = () => {
       year: 2025,
       visit: "https://indrail.codewithpratham.me",
     },
+    {
+      id: 3,
+      title: "Klyro — Digital Logic Simulator",
+      domain: "Full Stack - Web Dev",
+      desc: "Built an open-source digital logic simulator for the browser with a custom TypeScript engine. Users can wire 7400-series chips on a virtual breadboard, inspect live waveforms, simplify Boolean expressions with Karnaugh maps, and design finite-state machines and programmable logic devices.",
+      stack: ["NEXT.JS", "TYPESCRIPT", "TAILWIND CSS", "SUPABASE", "KONVA"],
+      year: 2026,
+      visit: "https://klyro.live",
+    },
   ];
 
   const ACTIVITY_LOG = [
+    {
+      id: 10,
+      time: "Dec - 2026",
+      title:
+        "Released Klyro v0.5.0 with programmable logic and sequential circuit labs",
+      domain: "FULL STACK",
+    },
+    {
+      id: 9,
+      time: "Nov - 2026",
+      title:
+        "Expanded Klyro with a Karnaugh map solver and visual finite-state machine builder",
+      domain: "FULL STACK",
+    },
+    {
+      id: 8,
+      time: "Nov - 2026",
+      title:
+        "Released Klyro v0.1.0 — a working circuit simulator with a virtual breadboard and live waveforms",
+      domain: "FULL STACK",
+    },
+    {
+      id: 7,
+      time: "Oct - 2026",
+      title:
+        "Started building Klyro, an open-source digital logic lab for the browser",
+      domain: "FULL STACK",
+    },
     {
       id: 1,
       time: "April - 2026",
